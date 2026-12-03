@@ -242,6 +242,17 @@
       "attachments": [],
       "processedAt": "2026-11-25T16:45:05.785Z",
       "runId": "45657085649"
+    },
+    {
+      "firmId": "ncc-group-security",
+      "messageId": "<c2362d48-fa11-4576-a42c-e397ada00242@atl1s11mta0161.xt.local>",
+      "subject": "Where are the blind spots in your application security?",
+      "from": "response@nccgroup.com",
+      "classification": "QUOTE_RECEIVED",
+      "date": "2026-12-02T10:09:13.000Z",
+      "attachments": [],
+      "processedAt": "2026-12-03T01:33:35.710Z",
+      "runId": "47012396775"
     }
   ],
   "byMessageId": {
@@ -487,7 +498,18 @@
       "attachments": [],
       "processedAt": "2026-11-25T16:45:05.785Z",
       "runId": "45657085649"
+    },
+    "<c2362d48-fa11-4576-a42c-e397ada00242@atl1s11mta0161.xt.local>": {
+      "firmId": "ncc-group-security",
+      "messageId": "<c2362d48-fa11-4576-a42c-e397ada00242@atl1s11mta0161.xt.local>",
+      "subject": "Where are the blind spots in your application security?",
+      "from": "response@nccgroup.com",
+      "classification": "QUOTE_RECEIVED",
+      "date": "2026-12-02T10:09:13.000Z",
+      "attachments": [],
+      "processedAt": "2026-12-03T01:33:35.710Z",
+      "runId": "47012396775"
     }
   },
-  "lastPollAt": "2026-12-02T01:06:36.178Z"
+  "lastPollAt": "2026-12-03T01:33:36.398Z"
 }

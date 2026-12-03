@@ -1,8 +1,14 @@
 {
   "notifyOwner": true,
-  "runId": "46784370982",
-  "at": "2026-12-02T01:06:36.185Z",
+  "runId": "47012396775",
+  "at": "2026-12-03T01:33:36.553Z",
   "events": [
+    {
+      "kind": "QUOTE_RECEIVED",
+      "firmId": "ncc-group-security",
+      "messageId": "<c2362d48-fa11-4576-a42c-e397ada00242@atl1s11mta0161.xt.local>",
+      "subject": "Where are the blind spots in your application security?"
+    },
     {
       "kind": "OWNER_CONTRACT_PAYMENT_BATCH_READY",
       "batchId": "OWNER_CONTRACT_PAYMENT_BATCH_15G3E",

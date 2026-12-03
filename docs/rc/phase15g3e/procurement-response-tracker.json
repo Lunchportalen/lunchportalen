@@ -45,12 +45,12 @@
     },
     {
       "firmId": "ncc-group-security",
-      "updatedAt": "2026-11-25T16:45:06.093Z",
+      "updatedAt": "2026-12-03T01:33:36.400Z",
       "lastClassification": "QUOTE_RECEIVED",
-      "lastMessageId": "<1330f701-2009-4bf4-942e-5523bbe7c638@atl1s11mta0161.xt.local>",
-      "lastSubject": "1 week to go: Resilient or just compliant?",
+      "lastMessageId": "<c2362d48-fa11-4576-a42c-e397ada00242@atl1s11mta0161.xt.local>",
+      "lastSubject": "Where are the blind spots in your application security?",
       "lastFrom": "response@nccgroup.com",
-      "lastDate": "2026-11-25T11:04:24.000Z"
+      "lastDate": "2026-12-02T10:09:13.000Z"
     }
   ]
 }
