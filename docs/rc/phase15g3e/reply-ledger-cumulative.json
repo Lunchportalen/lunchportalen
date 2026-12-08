@@ -253,6 +253,17 @@
       "attachments": [],
       "processedAt": "2026-12-03T01:33:35.710Z",
       "runId": "47012396775"
+    },
+    {
+      "firmId": "ncc-group-security",
+      "messageId": "<da542f91-9723-4988-9366-1e1af813ecab@atl1s11mta0015.xt.local>",
+      "subject": "Black Hat Europe 2026: Explore Continuous Penetration Testing",
+      "from": "response@nccgroup.com",
+      "classification": "QUOTE_RECEIVED",
+      "date": "2026-12-08T09:45:57.000Z",
+      "attachments": [],
+      "processedAt": "2026-12-08T21:07:46.958Z",
+      "runId": "48161449731"
     }
   ],
   "byMessageId": {
@@ -509,7 +520,18 @@
       "attachments": [],
       "processedAt": "2026-12-03T01:33:35.710Z",
       "runId": "47012396775"
+    },
+    "<da542f91-9723-4988-9366-1e1af813ecab@atl1s11mta0015.xt.local>": {
+      "firmId": "ncc-group-security",
+      "messageId": "<da542f91-9723-4988-9366-1e1af813ecab@atl1s11mta0015.xt.local>",
+      "subject": "Black Hat Europe 2026: Explore Continuous Penetration Testing",
+      "from": "response@nccgroup.com",
+      "classification": "QUOTE_RECEIVED",
+      "date": "2026-12-08T09:45:57.000Z",
+      "attachments": [],
+      "processedAt": "2026-12-08T21:07:46.958Z",
+      "runId": "48161449731"
     }
   },
-  "lastPollAt": "2026-12-08T06:59:13.928Z"
+  "lastPollAt": "2026-12-08T21:07:47.533Z"
 }

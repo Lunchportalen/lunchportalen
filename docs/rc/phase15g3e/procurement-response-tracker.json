@@ -45,12 +45,12 @@
     },
     {
       "firmId": "ncc-group-security",
-      "updatedAt": "2026-12-03T01:33:36.400Z",
+      "updatedAt": "2026-12-08T21:07:47.534Z",
       "lastClassification": "QUOTE_RECEIVED",
-      "lastMessageId": "<c2362d48-fa11-4576-a42c-e397ada00242@atl1s11mta0161.xt.local>",
-      "lastSubject": "Where are the blind spots in your application security?",
+      "lastMessageId": "<da542f91-9723-4988-9366-1e1af813ecab@atl1s11mta0015.xt.local>",
+      "lastSubject": "Black Hat Europe 2026: Explore Continuous Penetration Testing",
       "lastFrom": "response@nccgroup.com",
-      "lastDate": "2026-12-02T10:09:13.000Z"
+      "lastDate": "2026-12-08T09:45:57.000Z"
     }
   ]
 }
