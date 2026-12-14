@@ -1,0 +1,15 @@
+{
+  "runId": "49360202214",
+  "started_at": "2026-12-14T18:27:06.143Z",
+  "completed_at": "2026-12-14T18:30:36.325Z",
+  "status": "FAILED",
+  "error": "IMAP_AUTH_FAIL",
+  "failures": [
+    {
+      "type": "IMAP_AUTH_FAIL",
+      "detail": "Connection timeout"
+    }
+  ],
+  "secrets_exposed": 0,
+  "Decision": "NO-GO"
+}
