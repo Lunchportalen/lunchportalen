@@ -1,10 +1,10 @@
 {
-  "writtenAt": "2026-12-18T03:50:17.160Z",
+  "writtenAt": "2026-12-18T11:57:04.916Z",
   "decision": "OWNER_ACTION_REQUIRED",
   "last": {
-    "runId": "50220031384",
-    "started_at": "2026-12-18T03:49:52.233Z",
-    "completed_at": "2026-12-18T03:50:17.119Z",
+    "runId": "50290143653",
+    "started_at": "2026-12-18T11:56:36.006Z",
+    "completed_at": "2026-12-18T11:57:04.866Z",
     "replies_found": 0,
     "messages_classified": 0,
     "follow_ups_sent": 0,
@@ -40,8 +40,8 @@
       "cron": "0 */3 * * *",
       "enabled": true,
       "localTerminalDependency": "NONE",
-      "lastSuccessfulRun": "2026-12-18T03:50:17.119Z",
-      "nextScheduledRun": "2026-12-18T06:00:00.000Z"
+      "lastSuccessfulRun": "2026-12-18T11:57:04.866Z",
+      "nextScheduledRun": "2026-12-18T12:00:00.000Z"
     },
     "mailbox": {
       "imap": "PASS",
@@ -54,7 +54,7 @@
     "secretsExposed": 0,
     "productionLocks": "ACTIVE",
     "stripe": "OFF",
-    "updatedAt": "2026-12-18T03:50:17.119Z",
-    "runId": "50220031384"
+    "updatedAt": "2026-12-18T11:57:04.867Z",
+    "runId": "50290143653"
   }
 }
