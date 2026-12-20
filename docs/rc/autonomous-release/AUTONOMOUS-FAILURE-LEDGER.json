@@ -119,7 +119,14 @@
       "action": "close_pr",
       "pr": 610,
       "title": "chore: weekly repo-intelligence refresh"
+    },
+    {
+      "at": "2026-12-20T10:28:15.716Z",
+      "class": "AUTOMATION_NOISE",
+      "action": "close_pr",
+      "pr": 611,
+      "title": "chore: weekly repo-intelligence refresh"
     }
   ],
-  "updated_at": "2026-12-20T04:47:59.563Z"
+  "updated_at": "2026-12-20T10:28:18.623Z"
 }
