@@ -6,8 +6,8 @@
     "cron": "0 */3 * * *",
     "enabled": true,
     "localTerminalDependency": "NONE",
-    "lastSuccessfulRun": "2026-12-21T22:21:48.628Z",
-    "nextScheduledRun": "2026-12-22T00:00:00.000Z"
+    "lastSuccessfulRun": "2026-12-22T05:25:54.487Z",
+    "nextScheduledRun": "2026-12-22T06:00:00.000Z"
   },
   "mailbox": {
     "imap": "PASS",
@@ -20,6 +20,6 @@
   "secretsExposed": 0,
   "productionLocks": "ACTIVE",
   "stripe": "OFF",
-  "updatedAt": "2026-12-21T22:21:48.628Z",
-  "runId": "50913210957"
+  "updatedAt": "2026-12-22T05:25:54.487Z",
+  "runId": "50980720635"
 }
