@@ -1,7 +1,7 @@
 {
   "notifyOwner": true,
-  "runId": "51765858462",
-  "at": "2026-12-25T09:51:39.368Z",
+  "runId": "51827803090",
+  "at": "2026-12-25T18:17:30.161Z",
   "events": [
     {
       "kind": "OWNER_CONTRACT_PAYMENT_BATCH_READY",
